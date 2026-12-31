@@ -88,7 +88,7 @@ The results remained within the stated 0.5% handling-loss threshold, although th
 - Executive dashboard.
 
 ## Dashboard Preview
-
+![Executive Dashboard](executive-dashboard.png)
 <!-- Add your executive dashboard screenshot here -->
 
 ## Limitations
