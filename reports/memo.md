@@ -1,5 +1,6 @@
 Shwetsar Milk Producers' Cooperative Union
 Reporting period: November 2026
+
 Management finding
 The adjusted plant receipt weight was 2,029,544.9 kg, compared with 2,036,312.4 kg recorded at the collection centres. The adjusted difference is −6,767.5 kg (−0.3323%), within the normal handling-loss threshold of 0.5%. The initial claim of an approximately 1.4% shortage is therefore not supported by the corrected reconciliation.
 
