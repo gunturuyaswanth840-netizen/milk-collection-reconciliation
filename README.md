@@ -8,7 +8,7 @@ This project analyses and reconciles milk collection data against plant receipt 
 
 The objective was to investigate an initially reported shortage of approximately 1.4%, identify data-quality and measurement issues, and determine whether the remaining variance was within the organisation's normal handling-loss tolerance.
 
-The project was completed using **Google Sheets and Python**, combining spreadsheet-based analysis, data-cleaning techniques, reconciliation logic, exception investigation, sensitivity analysis, and an executive dashboard.
+The project was completed using **Google Sheets, Microsoft Excel, and Python**, combining spreadsheet-based analysis, data cleaning, reconciliation logic, exception investigation, sensitivity analysis, and dashboard development.
 
 ## Business Problem
 
@@ -45,7 +45,7 @@ The investigation focused on:
 4. **Plant Receipt Processing:** Classified receipts by shift and collection date, including overnight receipts.
 5. **Reconciliation:** Matched centre collections against plant receipts by centre, date, and shift.
 6. **Exception Analysis:** Investigated duplicate uploads, unit inconsistencies, timing differences, diversions, and measurement issues.
-7. **Sensitivity Analysis:** Evaluated how alternative conversion factors and the exclusion of selected centres affected the final variance.
+7. **Sensitivity Analysis:** Evaluated how alternative conversion factors and exclusion of selected centres affected the final variance.
 8. **Dashboard Development:** Created an executive dashboard to communicate the findings.
 9. **Python Implementation:** Developed a Python script to perform the reconciliation and generate analytical outputs.
 
@@ -90,33 +90,57 @@ The resulting variance ranged from **-0.1393% to -0.5247%**.
 
 The result is reasonably stable, but approaches or slightly exceeds the 0.5% threshold under the higher conversion-factor assumption. The conclusion also remains dependent on the estimated S2 scale correction.
 
-## Project Deliverables
+## Dashboard Visualisations
 
-- Centre-wise reconciliation report.
-- Shift-level reconciliation.
-- Python reconciliation script.
-- Duplicate and exception logs.
-- Sensitivity analysis.
-- Management findings and recommendations.
-- Complete Google Sheets/Excel analysis workbook.
-- Executive dashboard.
+### Executive Dashboard
 
-## Dashboard Preview
-
-![Centre Variance Analysis](centre-variance-analysis.png)
 ![Executive Dashboard](executive-dashboard.png)
 
-## Analysis Files
+### Centre Variance Analysis
 
-- **Excel Workbook:** Complete workbook containing the spreadsheet analysis and dashboard.
-- **Python Script:** `reconciliation.py`
-- **Reconciliation Output:** `reconciliation.csv`
-- **Exception Log:** `outputs/exception_log.csv`
-- **Sensitivity Analysis:** `outputs/sensitivity-analysis.csv`
-- **Management Memo:** `reports/memo.md`
-- **Methodology:** `documentation/formula-methodology.md`
-- **Business Rules:** `documentation/business-rules.md`
-- **Findings and Recommendations:** `documentation/findings-and-recommendations.md`
+![Centre Variance Analysis](centre-variance-analysis.png)
+
+## Project Files & Deliverables
+
+### Excel Workbook
+
+[Download the Complete Milk Collection Reconciliation Workbook](workbook/Task%202_%20Milk%20Collection%20Reconciliation.xlsx)
+
+Contains the completed spreadsheet analysis and dashboard.
+
+### Python Implementation
+
+- `reconciliation.py` – Python reconciliation and analysis script.
+- `reconciliation.csv` – Centre-wise reconciliation output.
+
+### Analysis Outputs
+
+- `outputs/Task 2_ Milk Collection Reconciliation - Duplicate_Log.csv` – Duplicate upload investigation.
+- `outputs/Task 2_ Milk Collection Reconciliation - Exception_Log.csv` – Exception investigation log.
+- `outputs/sensitivity-analysis.csv` – Sensitivity analysis results.
+
+### Documentation & Reports
+
+- `reports/memo.md` – Management findings and recommendations.
+- `documentation/formula-methodology.md` – Calculation methodology.
+- `documentation/business-rules.md` – Applied business rules.
+- `documentation/findings-and-recommendations.md` – Key findings and recommended actions.
+
+## Running the Python Analysis
+
+Install the required dependency:
+
+```bash
+pip install pandas
+```
+
+Run the script from the repository root:
+
+```bash
+python reconciliation.py
+```
+
+Ensure the required source CSV files are available in the expected `data/` directory before running the script.
 
 ## Limitations
 
@@ -139,6 +163,7 @@ The S2 dock-scale correction is estimated from observed reconciliation patterns 
 ## Author
 
 **Gunturu Yaswanth Sri Sai Charan**
+
 
 [GitHub](https://github.com/gunturuyaswanth840-netizen)
 
